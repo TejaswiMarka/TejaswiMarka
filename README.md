@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Tejaswi Marka</h1>  
-<h3 align="center">🌟Graduated CSE Student | Aspiring Software Engineer | Global UiPath Certified Developer | AI & ML Enthusiast</h3>  
+<h3 align="center">🌟Graduated CSE Student | Aspiring Software Engineer | Global UiPath Certified Developer | Python Developer | AI & ML Enthusiast</h3>  
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=4000&color=00C4FF&center=true&vCenter=true&width=600&lines=🚀+Passionate+about+AI+%26+Automation;💡+Problem+Solver+and+Quick+Learner;🎯+Building+Projects+in+AI%2C+ML+%26+RPA;📚+Always+Exploring+New+Technologies" alt="Typing SVG" />
